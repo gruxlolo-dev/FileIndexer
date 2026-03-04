@@ -534,7 +534,7 @@ auto fuzzy = index.search("FunctionName");           // Slower
 
 ## TODO / Future Improvements
 
-- [*] Load configuration from Lua config file
+- [ ] Load configuration from Lua config file
 - [ ] Performance optimizations
 - [ ] Replace heuristic parsers with regex-based or AST-based parsing
 - [ ] Add incremental rebuild (only re-index changed files)
